@@ -1,0 +1,1 @@
+console.log('LC2A website loaded');
